@@ -1,0 +1,143 @@
+{
+  "model_name": "Extra Trees CORE5+KNN+Poly2 (Tuned)",
+  "pipeline_type": "sklearn.pipeline.Pipeline",
+  "estimator_class": "Pipeline",
+  "feature_columns": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "core_signal_features": [
+    "Sulfate",
+    "ph",
+    "Hardness",
+    "Chloramines",
+    "Solids"
+  ],
+  "decision_threshold": 0.45,
+  "supports_predict_proba": true,
+  "training_feature_stats": {
+    "ph": {
+      "min": 0.2275,
+      "p05": 4.4356,
+      "median": 7.035,
+      "p95": 9.809,
+      "max": 13.5412
+    },
+    "Hardness": {
+      "min": 47.432,
+      "p05": 142.2771,
+      "median": 196.9281,
+      "p95": 250.4272,
+      "max": 323.124
+    },
+    "Solids": {
+      "min": 320.9426,
+      "p05": 9257.1173,
+      "median": 20866.3358,
+      "p95": 38417.1402,
+      "max": 61227.196
+    },
+    "Chloramines": {
+      "min": 0.352,
+      "p05": 4.438,
+      "median": 7.1182,
+      "p95": 9.7726,
+      "max": 13.0438
+    },
+    "Sulfate": {
+      "min": 129.0,
+      "p05": 266.9908,
+      "median": 333.0735,
+      "p95": 403.8644,
+      "max": 481.0306
+    },
+    "Conductivity": {
+      "min": 181.4838,
+      "p05": 300.0604,
+      "median": 424.9413,
+      "p95": 567.036,
+      "max": 753.3426
+    },
+    "Organic_carbon": {
+      "min": 2.2,
+      "p05": 8.8282,
+      "median": 14.2148,
+      "p95": 19.638,
+      "max": 27.0067
+    },
+    "Trihalomethanes": {
+      "min": 0.738,
+      "p05": 38.9073,
+      "median": 66.5657,
+      "p95": 91.8599,
+      "max": 124.0
+    },
+    "Turbidity": {
+      "min": 1.4922,
+      "p05": 2.6882,
+      "median": 3.9696,
+      "p95": 5.2248,
+      "max": 6.739
+    }
+  },
+  "sample_presets": {
+    "tidak_layak": {
+      "ph": 3.7621,
+      "Hardness": 196.0243,
+      "Solids": 45050.0023,
+      "Chloramines": 8.7256,
+      "Sulfate": 324.1462,
+      "Conductivity": 493.2265,
+      "Organic_carbon": 8.6622,
+      "Trihalomethanes": 85.1571,
+      "Turbidity": 4.9861
+    },
+    "layak": {
+      "ph": 9.2414,
+      "Hardness": 127.9188,
+      "Solids": 39566.7544,
+      "Chloramines": 8.8608,
+      "Sulfate": 281.9956,
+      "Conductivity": 487.3392,
+      "Organic_carbon": 9.5345,
+      "Trihalomethanes": 65.5167,
+      "Turbidity": 4.7189
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.6829,
+    "macro_f1": 0.6228,
+    "roc_auc": 0.7179,
+    "pr_auc": 0.6485,
+    "brier_score": 0.2034,
+    "precision_class_1": 0.6739,
+    "recall_class_0": 0.8875,
+    "recall_class_1": 0.3633,
+    "f1_class_1": 0.4721,
+    "complete_rows_roc_auc": 0.7661,
+    "complete_rows_accuracy": 0.7038,
+    "confusion_matrix": {
+      "tn": 355,
+      "fp": 45,
+      "fn": 163,
+      "tp": 93
+    }
+  },
+  "environment": {
+    "python": "3.13.14",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0",
+    "xgboost": null,
+    "lightgbm": null
+  },
+  "trained_at": "2026-12-03T21:18:03.467981+00:00"
+}

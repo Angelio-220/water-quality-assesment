@@ -1,0 +1,9 @@
+# Runtime dependencies untuk aplikasi Streamlit (Streamlit Community Cloud)
+# Dikunci sesuai lingkungan eksperimen Python 3.13.14 saat models/best_model.joblib dihasilkan.
+# Model final (Extra Trees CORE5+KNN+Poly2) murni scikit-learn, sehingga tidak memerlukan
+# xgboost, lightgbm, maupun imbalanced-learn saat runtime.
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.9.1
+joblib==1.6.0

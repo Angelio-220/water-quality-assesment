@@ -1,0 +1,11 @@
+# Development & experiment dependencies (Jupyter Notebook CRISP-DM & testing)
+-r requirements.txt
+
+jupyter
+ipykernel
+matplotlib
+seaborn
+xgboost
+lightgbm
+imbalanced-learn
+pytest
